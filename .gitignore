@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+data/processed/pkdd99.duckdb
+data/processed/customer_month_snapshot.parquet
+data/processed/hmm_states.parquet
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/

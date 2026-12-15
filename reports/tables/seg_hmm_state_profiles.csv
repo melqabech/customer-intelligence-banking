@@ -1,0 +1,6 @@
+,n,tx_mois,montant,solde,diversite,part_cash,carte,churn_3m,adoption_carte_6m
+0 — Creux transitoire / quasi inactif,4693,0.989,220.424,237.039,0.952,1.103,0.023,0.145,0.005
+1 — Faible activité,16231,1.407,967.811,2459.937,1.0,0.922,0.035,0.06,0.04
+2 — Activité régulière,48573,2.752,3083.654,3768.456,2.0,0.998,0.055,0.013,0.033
+3 — Activité soutenue,64969,4.024,3417.444,3611.785,3.0,0.861,0.073,0.005,0.032
+4 — Très actif et diversifié,51149,5.732,4578.909,4056.055,4.5,0.677,0.119,0.003,0.038

@@ -1,0 +1,4 @@
+action,n_contacts,event_rate_targeted,event_rate_eligible,event_rate_random_same_size,lift
+Rétention,44,0.2955,0.0114,0.0455,25.8956
+Proposer carte,1458,0.142,0.0582,0.0583,2.4412
+Proposer prêt,1091,0.1292,0.0185,0.0238,6.9777

@@ -1,0 +1,7 @@
+definition,target,train_events,test_events,test_rate,pr_auc,roc_auc,lift_10,note
+"baisse >30 %, 3 mois",churn_3m_d30,2210,2469.0,0.0503,0.3182,0.8897,5.5733,
+"baisse >50 %, 3 mois (principale)",churn_3m_d50,354,520.0,0.0106,0.1811,0.9536,8.2046,
+"baisse >70 %, 3 mois",churn_3m_d70,61,106.0,0.0022,0.126,0.9619,8.3522,
+"baisse >50 %, 6 mois",churn_6m_d50,254,346.0,0.0096,0.1477,0.9498,8.0413,
+inactivité totale 90 j,inactive_3m,65,246.0,0.0046,0.4411,0.9923,9.8307,
+inactivité totale 180 j,inactive_6m,21,,,,,,trop peu d'événements

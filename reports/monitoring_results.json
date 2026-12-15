@@ -1,0 +1,307 @@
+{
+  "score_psi": [
+    {
+      "model": "churn",
+      "score_psi_train_vs_valid": 0.0005,
+      "score_psi_train_vs_test": 0.0006
+    },
+    {
+      "model": "target_card",
+      "score_psi_train_vs_valid": 0.0175,
+      "score_psi_train_vs_test": 0.032
+    },
+    {
+      "model": "target_loan",
+      "score_psi_train_vs_valid": 0.027,
+      "score_psi_train_vs_test": 0.0763
+    }
+  ],
+  "top_csi": [
+    {
+      "model": "churn",
+      "feature": "tenure_months",
+      "csi": 0.6174
+    },
+    {
+      "model": "target_loan",
+      "feature": "tenure_months",
+      "csi": 0.5222
+    },
+    {
+      "model": "churn",
+      "feature": "months_since_change",
+      "csi": 0.4964
+    },
+    {
+      "model": "target_card",
+      "feature": "tenure_months",
+      "csi": 0.4909
+    },
+    {
+      "model": "target_loan",
+      "feature": "months_since_change",
+      "csi": 0.4655
+    },
+    {
+      "model": "target_card",
+      "feature": "months_since_change",
+      "csi": 0.4336
+    },
+    {
+      "model": "target_loan",
+      "feature": "balance_min_3m",
+      "csi": 0.126
+    },
+    {
+      "model": "churn",
+      "feature": "balance_min_3m",
+      "csi": 0.1118
+    },
+    {
+      "model": "target_card",
+      "feature": "balance_min_3m",
+      "csi": 0.0954
+    },
+    {
+      "model": "churn",
+      "feature": "activity_gap_vs_habit",
+      "csi": 0.0921
+    }
+  ],
+  "csi_alerts_gt_0.25": 6,
+  "fairness": [
+    {
+      "model": "churn",
+      "attribute": "sexe",
+      "group": "F",
+      "n": 24139,
+      "observed_rate": 0.0099,
+      "mean_score": 0.0066,
+      "calibration_gap": -0.0033,
+      "selection_rate_top10": 0.1046,
+      "recall_top10": 0.8619,
+      "roc_auc": 0.9475
+    },
+    {
+      "model": "churn",
+      "attribute": "sexe",
+      "group": "M",
+      "n": 24940,
+      "observed_rate": 0.0113,
+      "mean_score": 0.0074,
+      "calibration_gap": -0.0038,
+      "selection_rate_top10": 0.1108,
+      "recall_top10": 0.8434,
+      "roc_auc": 0.94
+    },
+    {
+      "model": "churn",
+      "attribute": "age_band",
+      "group": "<30",
+      "n": 12615,
+      "observed_rate": 0.0127,
+      "mean_score": 0.0097,
+      "calibration_gap": -0.003,
+      "selection_rate_top10": 0.1417,
+      "recall_top10": 0.85,
+      "roc_auc": 0.9361
+    },
+    {
+      "model": "churn",
+      "attribute": "age_band",
+      "group": "30-44",
+      "n": 13186,
+      "observed_rate": 0.013,
+      "mean_score": 0.0082,
+      "calibration_gap": -0.0049,
+      "selection_rate_top10": 0.1251,
+      "recall_top10": 0.907,
+      "roc_auc": 0.9483
+    },
+    {
+      "model": "churn",
+      "attribute": "age_band",
+      "group": "45-59",
+      "n": 13786,
+      "observed_rate": 0.0115,
+      "mean_score": 0.0079,
+      "calibration_gap": -0.0036,
+      "selection_rate_top10": 0.1261,
+      "recall_top10": 0.8544,
+      "roc_auc": 0.9349
+    },
+    {
+      "model": "churn",
+      "attribute": "age_band",
+      "group": "60+",
+      "n": 9492,
+      "observed_rate": 0.0032,
+      "mean_score": 0.0007,
+      "calibration_gap": -0.0025,
+      "selection_rate_top10": 0.012,
+      "recall_top10": 0.5333,
+      "roc_auc": 0.9395
+    },
+    {
+      "model": "target_card",
+      "attribute": "sexe",
+      "group": "F",
+      "n": 16648,
+      "observed_rate": 0.0522,
+      "mean_score": 0.0386,
+      "calibration_gap": -0.0136,
+      "selection_rate_top10": 0.1256,
+      "recall_top10": 0.3659,
+      "roc_auc": 0.8147
+    },
+    {
+      "model": "target_card",
+      "attribute": "sexe",
+      "group": "M",
+      "n": 16740,
+      "observed_rate": 0.0536,
+      "mean_score": 0.0379,
+      "calibration_gap": -0.0157,
+      "selection_rate_top10": 0.1246,
+      "recall_top10": 0.382,
+      "roc_auc": 0.8262
+    },
+    {
+      "model": "target_card",
+      "attribute": "age_band",
+      "group": "<30",
+      "n": 8563,
+      "observed_rate": 0.0695,
+      "mean_score": 0.0487,
+      "calibration_gap": -0.0208,
+      "selection_rate_top10": 0.1937,
+      "recall_top10": 0.4605,
+      "roc_auc": 0.7806
+    },
+    {
+      "model": "target_card",
+      "attribute": "age_band",
+      "group": "30-44",
+      "n": 8975,
+      "observed_rate": 0.0559,
+      "mean_score": 0.0427,
+      "calibration_gap": -0.0133,
+      "selection_rate_top10": 0.1388,
+      "recall_top10": 0.3944,
+      "roc_auc": 0.8094
+    },
+    {
+      "model": "target_card",
+      "attribute": "age_band",
+      "group": "45-59",
+      "n": 9026,
+      "observed_rate": 0.064,
+      "mean_score": 0.0398,
+      "calibration_gap": -0.0242,
+      "selection_rate_top10": 0.0866,
+      "recall_top10": 0.2439,
+      "roc_auc": 0.7909
+    },
+    {
+      "model": "target_card",
+      "attribute": "age_band",
+      "group": "60+",
+      "n": 6824,
+      "observed_rate": 0.0135,
+      "mean_score": 0.0173,
+      "calibration_gap": 0.0038,
+      "selection_rate_top10": 0.0718,
+      "recall_top10": 0.5217,
+      "roc_auc": 0.9305
+    },
+    {
+      "model": "target_loan",
+      "attribute": "sexe",
+      "group": "F",
+      "n": 16139,
+      "observed_rate": 0.0211,
+      "mean_score": 0.0171,
+      "calibration_gap": -0.004,
+      "selection_rate_top10": 0.0982,
+      "recall_top10": 0.8886,
+      "roc_auc": 0.9671
+    },
+    {
+      "model": "target_loan",
+      "attribute": "sexe",
+      "group": "M",
+      "n": 16737,
+      "observed_rate": 0.0185,
+      "mean_score": 0.0178,
+      "calibration_gap": -0.0007,
+      "selection_rate_top10": 0.1019,
+      "recall_top10": 0.9094,
+      "roc_auc": 0.9676
+    },
+    {
+      "model": "target_loan",
+      "attribute": "age_band",
+      "group": "<30",
+      "n": 8813,
+      "observed_rate": 0.0237,
+      "mean_score": 0.0236,
+      "calibration_gap": -0.0002,
+      "selection_rate_top10": 0.1272,
+      "recall_top10": 0.9378,
+      "roc_auc": 0.966
+    },
+    {
+      "model": "target_loan",
+      "attribute": "age_band",
+      "group": "30-44",
+      "n": 8352,
+      "observed_rate": 0.0226,
+      "mean_score": 0.0209,
+      "calibration_gap": -0.0017,
+      "selection_rate_top10": 0.1216,
+      "recall_top10": 0.8783,
+      "roc_auc": 0.9539
+    },
+    {
+      "model": "target_loan",
+      "attribute": "age_band",
+      "group": "45-59",
+      "n": 8861,
+      "observed_rate": 0.0255,
+      "mean_score": 0.0203,
+      "calibration_gap": -0.0052,
+      "selection_rate_top10": 0.1199,
+      "recall_top10": 0.8894,
+      "roc_auc": 0.9608
+    },
+    {
+      "model": "target_loan",
+      "attribute": "age_band",
+      "group": "60+",
+      "n": 6850,
+      "observed_rate": 0.0038,
+      "mean_score": 0.0017,
+      "calibration_gap": -0.0021,
+      "selection_rate_top10": 0.0134,
+      "recall_top10": 0.8077,
+      "roc_auc": 0.9941
+    }
+  ],
+  "loan_tenure_check": {
+    "share_loans_within_24m": 1.0,
+    "pr_auc_tenure_only": 0.060029014492337204,
+    "roc_auc_tenure_only": 0.8395243448911295,
+    "pr_auc_full_model": 0.47069049595484447,
+    "pr_auc_full_model_tenure_le_24": 0.47181761297443525,
+    "roc_auc_full_model_tenure_le_24": 0.9288385821351675,
+    "base_rate_tenure_le_24": 0.04446268554620699
+  },
+  "hmm_month_to_month_persistence": {
+    "train": 0.6691865850471607,
+    "test": 0.6951012839504914
+  },
+  "solicitation": {
+    "max_contacts_per_client_6m": 2,
+    "cap": 2
+  }
+}

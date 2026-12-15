@@ -1,0 +1,7 @@
+rfm_segment,n,recence,frequence,montant,churn_3m,adoption_carte_6m
+Champions,434,2.915,61.682,76396.465,0.021,0.039
+Dormants,623,19.019,30.43,14020.471,0.0,0.02
+Fidèles,640,5.964,50.984,49233.114,0.014,0.042
+Intermédiaires,228,8.658,29.263,15586.686,0.0,0.032
+Récents peu actifs,425,3.104,32.426,16647.206,0.003,0.019
+À risque (valeur élevée),528,15.794,54.964,47825.448,0.01,0.04

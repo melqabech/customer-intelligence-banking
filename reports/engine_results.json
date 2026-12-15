@@ -1,0 +1,143 @@
+{
+  "backtest": {
+    "table": [
+      {
+        "action": "Rétention",
+        "n_contacts": 44,
+        "event_rate_targeted": 0.2955,
+        "event_rate_eligible": 0.0114,
+        "event_rate_random_same_size": 0.0455,
+        "lift": 25.8956
+      },
+      {
+        "action": "Proposer carte",
+        "n_contacts": 1458,
+        "event_rate_targeted": 0.142,
+        "event_rate_eligible": 0.0582,
+        "event_rate_random_same_size": 0.0583,
+        "lift": 2.4412
+      },
+      {
+        "action": "Proposer prêt",
+        "n_contacts": 1091,
+        "event_rate_targeted": 0.1292,
+        "event_rate_eligible": 0.0185,
+        "event_rate_random_same_size": 0.0238,
+        "lift": 6.9777
+      }
+    ],
+    "max_contacts_per_client": 2,
+    "clients_contacted": 1495,
+    "avg_loan_amount": 13847.660641399416
+  },
+  "policy_comparison_totals": {
+    "card_adopters_engine": 320,
+    "churners_engine": 44,
+    "card_adopters_card_only": 464,
+    "churners_card_only": 9,
+    "card_adopters_churn_only": 147,
+    "churners_churn_only": 247
+  },
+  "current": {
+    "n_clients": 4500,
+    "action_counts": {
+      "Aucune action": 2794,
+      "Proposer carte": 1371,
+      "Surveiller": 172,
+      "Proposer prêt": 109,
+      "Rétention": 54
+    },
+    "contacted": 450,
+    "contacted_mix": {
+      "Proposer carte": 388,
+      "Proposer prêt": 60,
+      "Rétention": 2
+    }
+  },
+  "assumption_sensitivity": [
+    {
+      "retention_save_rate": 0.05,
+      "value_card": 60.0,
+      "Rétention": 2,
+      "Proposer carte": 353,
+      "Proposer prêt": 95
+    },
+    {
+      "retention_save_rate": 0.05,
+      "value_card": 120.0,
+      "Rétention": 0,
+      "Proposer carte": 390,
+      "Proposer prêt": 60
+    },
+    {
+      "retention_save_rate": 0.05,
+      "value_card": 240.0,
+      "Rétention": 0,
+      "Proposer carte": 415,
+      "Proposer prêt": 35
+    },
+    {
+      "retention_save_rate": 0.1,
+      "value_card": 60.0,
+      "Rétention": 48,
+      "Proposer carte": 308,
+      "Proposer prêt": 94
+    },
+    {
+      "retention_save_rate": 0.1,
+      "value_card": 120.0,
+      "Rétention": 2,
+      "Proposer carte": 388,
+      "Proposer prêt": 60
+    },
+    {
+      "retention_save_rate": 0.1,
+      "value_card": 240.0,
+      "Rétention": 0,
+      "Proposer carte": 415,
+      "Proposer prêt": 35
+    },
+    {
+      "retention_save_rate": 0.3,
+      "value_card": 60.0,
+      "Rétention": 140,
+      "Proposer carte": 222,
+      "Proposer prêt": 88
+    },
+    {
+      "retention_save_rate": 0.3,
+      "value_card": 120.0,
+      "Rétention": 97,
+      "Proposer carte": 298,
+      "Proposer prêt": 55
+    },
+    {
+      "retention_save_rate": 0.3,
+      "value_card": 240.0,
+      "Rétention": 25,
+      "Proposer carte": 391,
+      "Proposer prêt": 34
+    },
+    {
+      "retention_save_rate": 0.5,
+      "value_card": 60.0,
+      "Rétention": 239,
+      "Proposer carte": 127,
+      "Proposer prêt": 84
+    },
+    {
+      "retention_save_rate": 0.5,
+      "value_card": 120.0,
+      "Rétention": 136,
+      "Proposer carte": 262,
+      "Proposer prêt": 52
+    },
+    {
+      "retention_save_rate": 0.5,
+      "value_card": 240.0,
+      "Rétention": 71,
+      "Proposer carte": 346,
+      "Proposer prêt": 33
+    }
+  ]
+}

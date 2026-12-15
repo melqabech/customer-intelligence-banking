@@ -1,0 +1,9 @@
+feature_set,n_features,model,pr_auc,pr_auc_ci_low,pr_auc_ci_high,roc_auc,recall@10%,lift@10%
+1_classique,45,logistic,0.1608,0.1389,0.1984,0.9456,0.8238,8.2382
+1_classique,45,xgboost,0.1901,0.1667,0.2214,0.9566,0.8488,8.4881
+2_+evolution,57,logistic,0.167,0.1462,0.2071,0.9459,0.8216,8.216
+2_+evolution,57,xgboost,0.1668,0.1381,0.2081,0.9488,0.8165,8.1653
+3_+ruptures,62,logistic,0.1652,0.1433,0.2049,0.9461,0.8317,8.3171
+3_+ruptures,62,xgboost,0.1862,0.1559,0.229,0.9549,0.8498,8.4976
+4_+ruptures+HMM,69,logistic,0.1662,0.1432,0.2083,0.9464,0.821,8.2103
+4_+ruptures+HMM,69,xgboost,0.1811,0.1531,0.2218,0.9536,0.8205,8.2046

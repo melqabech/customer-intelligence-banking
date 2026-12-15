@@ -1,0 +1,201 @@
+account_id,segment_hmm,p_churn,p_card,p_loan,clv_12m,best_action,expected_value,contacted,priority_rank,motif,frequency_3m,activity_gap_vs_habit,has_card,has_loan,age,is_female
+1259,4 — Très actif et diversifié,0.0001,0.0001,0.8464,16141.997,Proposer prêt,346.6114,True,1,propension prêt 85%,21.0,0.0366,0,0,42.152,0
+3300,3 — Activité soutenue,0.0016,,0.4259,50441.968,Proposer prêt,171.9447,True,2,propension prêt 43%,16.0,0.1754,1,0,50.1383,1
+777,2 — Activité régulière,0.0632,0.106,0.393,53939.182,Proposer prêt,158.2708,True,3,risque de désengagement 6%; propension carte 11%; propension prêt 39%,19.0,0.3236,0,0,63.6906,0
+3501,4 — Très actif et diversifié,0.0001,0.0001,0.3497,20834.176,Proposer prêt,140.2804,True,4,propension prêt 35%,16.0,0.2735,0,0,37.2375,0
+1866,3 — Activité soutenue,0.0001,0.0895,0.3392,13692.806,Proposer prêt,135.9295,True,5,propension carte 9%; propension prêt 34%,16.0,0.2886,0,0,55.6496,0
+1125,4 — Très actif et diversifié,0.0062,0.0244,0.3185,57230.517,Proposer prêt,127.3217,True,6,propension prêt 32%,26.0,0.1378,0,0,39.6769,0
+407,4 — Très actif et diversifié,0.0001,0.0244,0.3069,19188.511,Proposer prêt,122.5067,True,7,propension prêt 31%,18.0,0.1997,0,0,63.1814,0
+2918,3 — Activité soutenue,0.0972,0.0244,0.2864,36489.409,Proposer prêt,113.9991,True,8,risque de désengagement 10%; propension prêt 29%,18.0,0.4299,0,0,24.6133,0
+2857,3 — Activité soutenue,0.1515,0.0608,0.2597,49840.846,Proposer prêt,102.8788,True,9,risque de désengagement 15%; propension carte 6%; propension prêt 26%,17.0,0.0117,0,0,24.4572,0
+284,4 — Très actif et diversifié,0.0001,0.0608,0.2478,23194.954,Proposer prêt,97.9499,True,10,propension carte 6%; propension prêt 25%,14.0,0.1297,0,0,35.4606,1
+3274,3 — Activité soutenue,0.0062,0.0244,0.2323,25305.046,Proposer prêt,91.4896,True,11,propension prêt 23%,15.0,0.3597,0,0,24.8953,0
+1313,2 — Activité régulière,0.0462,0.0934,0.2251,63515.684,Proposer prêt,88.5247,True,12,risque de désengagement 5%; propension carte 9%; propension prêt 23%,18.0,0.1194,0,0,48.1725,0
+2174,2 — Activité régulière,0.0074,0.0608,0.2017,15675.165,Proposer prêt,78.808,True,13,propension carte 6%; propension prêt 20%,13.0,0.5158,0,0,28.6133,0
+811,2 — Activité régulière,0.0001,0.1252,0.1835,34355.587,Proposer prêt,71.2242,True,14,propension carte 13%; propension prêt 18%,11.0,-0.0153,0,0,28.2355,1
+4527,2 — Activité régulière,0.0632,,0.1609,25926.977,Proposer prêt,61.822,True,15,risque de désengagement 6%; propension prêt 16%,11.0,0.0052,1,0,30.2779,1
+1198,3 — Activité soutenue,0.0016,0.0007,0.1478,21121.16,Proposer prêt,56.3978,True,16,propension prêt 15%,13.0,0.1503,0,0,44.4244,0
+2594,4 — Très actif et diversifié,0.0062,,0.1427,38949.805,Proposer prêt,54.2837,True,17,propension prêt 14%,23.0,0.204,1,0,43.5866,1
+509,2 — Activité régulière,0.0062,0.0007,0.1368,16125.388,Proposer prêt,51.8319,True,18,propension prêt 14%,10.0,0.0009,0,0,46.2149,0
+1968,3 — Activité soutenue,,0.0268,0.1363,13899.134,Proposer prêt,51.6026,True,19,propension prêt 14%,5.0,0.0021,0,0,22.3546,1
+3382,2 — Activité régulière,0.0972,0.0244,0.1337,20847.07,Proposer prêt,50.531,True,20,risque de désengagement 10%; propension prêt 13%,8.0,0.1819,0,0,27.5264,0
+3496,2 — Activité régulière,0.0062,0.0934,0.1303,34160.33,Proposer prêt,49.1279,True,21,propension carte 9%; propension prêt 13%,10.0,-0.066,0,0,21.744,1
+10558,4 — Très actif et diversifié,0.0062,,0.1278,33525.71,Proposer prêt,48.0741,True,22,propension prêt 13%,27.0,0.2507,1,0,25.6482,1
+2444,3 — Activité soutenue,0.0001,,0.1236,31346.291,Proposer prêt,46.3587,True,23,propension prêt 12%,13.0,0.1917,1,0,48.334,1
+3299,3 — Activité soutenue,0.0257,0.0895,0.1198,22008.923,Proposer prêt,44.7622,True,24,propension carte 9%; propension prêt 12%,17.0,0.5666,0,0,31.6249,0
+133,4 — Très actif et diversifié,0.0119,0.0532,0.1154,48995.543,Proposer prêt,42.9375,True,25,propension carte 5%; propension prêt 12%,23.0,0.3047,0,0,56.6817,1
+679,4 — Très actif et diversifié,0.0001,0.1252,0.1069,16454.465,Proposer prêt,39.4281,True,26,propension carte 13%; propension prêt 11%,23.0,0.2501,0,0,34.1766,1
+1845,3 — Activité soutenue,0.1077,0.0591,0.0993,33285.203,Proposer prêt,36.2674,True,27,risque de désengagement 11%; propension carte 6%; propension prêt 10%,13.0,-0.034,0,0,40.2437,0
+1953,1 — Faible activité,0.1515,,0.0984,51566.073,Proposer prêt,35.8839,True,28,risque de désengagement 15%; P(état faible le mois prochain) 59%; propension prêt 10%,16.0,0.0218,1,0,30.4285,0
+3724,1 — Faible activité,0.0119,,0.0969,9437.064,Proposer prêt,35.2713,True,29,P(état faible le mois prochain) 59%; propension prêt 10%,9.0,0.2981,1,0,33.3114,1
+298,2 — Activité régulière,0.0062,0.0007,0.092,13346.017,Proposer prêt,33.2292,True,30,propension prêt 9%,7.0,-0.0079,0,0,48.679,1
+4471,3 — Activité soutenue,0.0062,0.0244,0.0913,32415.621,Proposer prêt,32.9203,True,31,propension prêt 9%,13.0,0.0207,0,0,43.0773,0
+2338,3 — Activité soutenue,0.1077,0.1111,0.088,38527.045,Proposer prêt,31.5656,True,32,risque de désengagement 11%; propension carte 11%; propension prêt 9%,14.0,0.1214,0,0,63.9233,0
+2371,4 — Très actif et diversifié,0.0001,,0.0875,17588.701,Proposer prêt,31.3641,True,33,propension prêt 9%,28.0,1.5419,1,0,50.1164,0
+3872,4 — Très actif et diversifié,0.0001,0.0532,0.0867,17674.559,Proposer prêt,31.02,True,34,propension carte 5%; propension prêt 9%,22.0,-0.0503,0,0,57.681,0
+3208,4 — Très actif et diversifié,0.0972,0.0591,0.0859,42153.915,Proposer prêt,30.6897,True,35,risque de désengagement 10%; propension carte 6%; propension prêt 9%,19.0,0.3,0,0,37.3525,1
+170,2 — Activité régulière,0.0001,0.25,0.0001,19115.304,Proposer carte,25.0,True,36,propension carte 25%,8.0,-0.0245,0,0,35.718,1
+2889,3 — Activité soutenue,0.0001,0.25,0.0011,43040.722,Proposer carte,25.0,True,37,propension carte 25%,14.0,0.0252,0,0,28.011,1
+3596,2 — Activité régulière,0.0001,0.25,0.0001,21120.422,Proposer carte,25.0,True,38,propension carte 25%,9.0,0.0223,0,0,21.2923,1
+2480,2 — Activité régulière,0.0972,,0.0703,52768.735,Proposer prêt,24.2175,True,39,risque de désengagement 10%; propension prêt 7%,14.0,0.027,1,0,57.5441,1
+2759,3 — Activité soutenue,0.1515,0.0934,0.0693,35469.343,Proposer prêt,23.799,True,40,risque de désengagement 15%; propension carte 9%; propension prêt 7%,20.0,0.1686,0,0,29.1253,1
+1838,3 — Activité soutenue,0.1515,0.0591,0.0647,25883.778,Proposer prêt,21.8724,True,41,risque de désengagement 15%; propension carte 6%; propension prêt 6%,21.0,0.2403,0,0,54.3135,0
+4003,2 — Activité régulière,0.0632,0.1057,0.0616,60299.337,Proposer prêt,20.6095,True,42,risque de désengagement 6%; propension carte 11%; propension prêt 6%,14.0,-0.2143,0,0,21.0103,1
+3987,3 — Activité soutenue,0.0001,0.0001,0.0594,11983.195,Proposer prêt,19.6942,True,43,propension prêt 6%,13.0,0.141,0,0,50.0068,0
+1598,4 — Très actif et diversifié,0.0074,0.0608,0.0571,44558.701,Proposer prêt,18.709,True,44,propension carte 6%; propension prêt 6%,22.0,0.1603,0,0,43.2088,1
+2007,3 — Activité soutenue,0.0972,0.0608,0.0549,53010.531,Proposer prêt,17.8007,True,45,risque de désengagement 10%; propension carte 6%; propension prêt 5%,15.0,0.0885,0,0,62.0096,0
+1230,2 — Activité régulière,0.0635,,0.0541,40038.132,Proposer prêt,17.456,True,46,risque de désengagement 6%; propension prêt 5%,20.0,0.5597,1,0,47.6441,1
+1000,4 — Très actif et diversifié,0.0001,0.0608,0.0532,36902.539,Proposer prêt,17.0806,True,47,propension carte 6%; propension prêt 5%,19.0,-0.0563,0,0,24.1424,1
+3169,4 — Très actif et diversifié,0.0001,0.0007,0.0529,20087.152,Proposer prêt,16.97,True,48,propension prêt 5%,14.0,0.2561,0,0,63.8357,0
+10973,2 — Activité régulière,0.25,0.106,,50661.918,Rétention,16.5095,True,49,risque de désengagement 25%; propension carte 11%,14.0,-0.1214,0,1,29.6016,1
+4158,2 — Activité régulière,0.0119,,0.051,28765.175,Proposer prêt,16.2006,True,50,propension prêt 5%,9.0,-0.0622,1,0,26.2724,1
+2646,4 — Très actif et diversifié,0.0119,,0.0508,52822.206,Proposer prêt,16.1196,True,51,propension prêt 5%,20.0,-0.1133,1,0,59.4661,0
+3722,3 — Activité soutenue,0.0001,0.0001,0.0486,13409.831,Proposer prêt,15.1697,True,52,propension prêt 5%,12.0,0.192,0,0,50.7707,0
+1681,4 — Très actif et diversifié,0.0001,0.0895,0.0451,24941.557,Proposer prêt,13.7489,True,53,propension carte 9%; propension prêt 5%,20.0,0.1235,0,0,42.3874,0
+635,3 — Activité soutenue,0.25,0.0268,0.0002,37871.358,Rétention,13.5911,True,54,risque de désengagement 25%,12.0,-0.4397,0,0,61.6975,0
+6636,2 — Activité régulière,0.0119,0.0608,0.0446,31552.263,Proposer prêt,13.5413,True,55,propension carte 6%; propension prêt 4%,15.0,-0.0695,0,0,56.5257,0
+21,3 — Activité soutenue,0.0001,0.0895,0.0427,10784.636,Proposer prêt,12.7478,True,56,propension carte 9%; propension prêt 4%,12.0,0.2172,0,0,32.7666,1
+3444,2 — Activité régulière,0.0001,,0.0422,17593.554,Proposer prêt,12.5256,True,57,propension prêt 4%,7.0,-0.1885,1,0,43.8029,0
+2394,4 — Très actif et diversifié,0.0016,0.0209,0.0403,15952.103,Proposer prêt,11.7292,True,58,propension prêt 4%,17.0,0.0297,0,0,47.2225,0
+2634,2 — Activité régulière,0.0001,0.1252,0.04,17128.984,Proposer prêt,11.5986,True,59,propension carte 13%; propension prêt 4%,7.0,-0.0411,0,0,50.8036,1
+3048,2 — Activité régulière,,0.1252,0.0397,9706.038,Proposer prêt,11.4733,True,60,propension carte 13%; propension prêt 4%,6.0,0.1472,0,0,24.8214,0
+4475,3 — Activité soutenue,0.0001,0.0244,0.0393,19126.949,Proposer prêt,11.344,True,61,propension prêt 4%,11.0,0.2421,0,0,29.4209,1
+3986,4 — Très actif et diversifié,0.0001,0.0001,0.0388,11415.42,Proposer prêt,11.123,True,62,propension prêt 4%,14.0,-0.0809,0,0,54.9131,1
+1177,4 — Très actif et diversifié,0.0001,0.0007,0.0386,20944.057,Proposer prêt,11.0382,True,63,propension prêt 4%,15.0,0.2602,0,0,32.1342,1
+291,4 — Très actif et diversifié,0.0632,0.1252,0.0381,74412.615,Proposer prêt,10.8097,True,64,risque de désengagement 6%; propension carte 13%; propension prêt 4%,22.0,-0.0702,0,0,33.18,0
+3156,2 — Activité régulière,0.1077,0.0608,0.0367,33804.906,Proposer prêt,10.2329,True,65,risque de désengagement 11%; propension carte 6%; propension prêt 4%,8.0,-0.1241,0,0,32.9281,0
+6,3 — Activité soutenue,0.0001,0.1252,0.0,6594.628,Proposer carte,10.0252,True,66,propension carte 13%,8.0,-0.0837,0,0,60.8569,1
+10,3 — Activité soutenue,0.0001,0.1252,0.0001,19486.086,Proposer carte,10.0252,True,67,propension carte 13%,12.0,0.0099,0,0,24.5914,1
+23,3 — Activité soutenue,0.0001,0.1252,0.0,25955.439,Proposer carte,10.0252,True,68,propension carte 13%,10.0,-0.0805,0,0,47.3046,1
+32,2 — Activité régulière,0.0001,0.1252,0.0003,18026.438,Proposer carte,10.0252,True,69,propension carte 13%,8.0,-0.0567,0,0,41.9384,1
+36,3 — Activité soutenue,0.0001,0.1252,0.0001,23119.812,Proposer carte,10.0252,True,70,propension carte 13%,11.0,-0.0201,0,0,21.9685,1
+41,2 — Activité régulière,0.0001,0.1252,0.0186,14997.374,Proposer carte,10.0252,True,71,propension carte 13%,9.0,0.1432,0,0,39.6413,1
+57,3 — Activité soutenue,0.0001,0.1252,0.0001,24469.998,Proposer carte,10.0252,True,72,propension carte 13%,11.0,-0.0676,0,0,47.1403,1
+70,3 — Activité soutenue,0.0001,0.1252,0.0001,10554.789,Proposer carte,10.0252,True,73,propension carte 13%,10.0,-0.0892,0,0,22.6721,0
+78,3 — Activité soutenue,0.0001,0.1252,0.0,20325.83,Proposer carte,10.0252,True,74,propension carte 13%,10.0,-0.0773,0,0,32.553,1
+101,4 — Très actif et diversifié,0.0001,0.1252,0.0,20769.956,Proposer carte,10.0252,True,75,propension carte 13%,12.0,-0.1199,0,0,35.1321,1
+112,3 — Activité soutenue,0.0001,0.1252,0.0,6717.633,Proposer carte,10.0252,True,76,propension carte 13%,7.0,-0.0773,0,0,66.9514,0
+126,3 — Activité soutenue,0.0242,0.1252,0.0005,28100.31,Proposer carte,10.0252,True,77,propension carte 13%,14.0,0.0531,0,0,27.2717,1
+135,2 — Activité régulière,0.0001,0.1252,0.0,5629.319,Proposer carte,10.0252,True,78,propension carte 13%,8.0,-0.0757,0,0,57.2047,0
+140,1 — Faible activité,,0.1252,0.0004,5421.15,Proposer carte,10.0252,True,79,P(état faible le mois prochain) 59%; propension carte 13%,5.0,0.2113,0,0,22.152,1
+145,3 — Activité soutenue,0.0001,0.1252,0.0,9272.146,Proposer carte,10.0252,True,80,propension carte 13%,10.0,-0.1102,0,0,38.4668,0
+149,2 — Activité régulière,0.0001,0.1252,0.0043,2916.165,Proposer carte,10.0252,True,81,propension carte 13%,12.0,0.3716,0,0,18.0041,0
+164,1 — Faible activité,,0.1252,0.0001,5230.016,Proposer carte,10.0252,True,82,P(état faible le mois prochain) 59%; propension carte 13%,3.0,-0.0653,0,0,22.4641,0
+165,3 — Activité soutenue,0.0001,0.1252,0.0,6816.329,Proposer carte,10.0252,True,83,propension carte 13%,8.0,-0.1764,0,0,75.5291,0
+177,2 — Activité régulière,0.0001,0.1252,0.0044,19575.736,Proposer carte,10.0252,True,84,propension carte 13%,6.0,-0.0829,0,0,38.9185,0
+184,2 — Activité régulière,0.0001,0.1252,0.0001,21869.259,Proposer carte,10.0252,True,85,propension carte 13%,8.0,-0.0674,0,0,43.6413,0
+189,4 — Très actif et diversifié,0.0001,0.1252,0.003,21562.171,Proposer carte,10.0252,True,86,propension carte 13%,17.0,-0.0387,0,0,29.4428,0
+221,3 — Activité soutenue,0.0001,0.1252,0.0001,23890.772,Proposer carte,10.0252,True,87,propension carte 13%,11.0,-0.0018,0,0,31.3429,1
+225,3 — Activité soutenue,0.0001,0.1252,0.0,8088.204,Proposer carte,10.0252,True,88,propension carte 13%,11.0,-0.2143,0,0,51.8166,0
+250,3 — Activité soutenue,0.0001,0.1252,0.0002,5749.022,Proposer carte,10.0252,True,89,propension carte 13%,10.0,-0.0876,0,0,27.8522,0
+252,3 — Activité soutenue,0.0001,0.1252,0.0,4316.998,Proposer carte,10.0252,True,90,propension carte 13%,10.0,-0.0247,0,0,64.8077,1
+263,3 — Activité soutenue,0.0001,0.1252,0.0002,35323.267,Proposer carte,10.0252,True,91,propension carte 13%,12.0,-0.0263,0,0,41.2348,1
+271,3 — Activité soutenue,0.0001,0.1252,0.0,5739.907,Proposer carte,10.0252,True,92,propension carte 13%,13.0,0.1903,0,0,80.9336,1
+312,3 — Activité soutenue,0.0001,0.1252,0.0001,13261.448,Proposer carte,10.0252,True,93,propension carte 13%,10.0,-0.095,0,0,25.9466,0
+346,3 — Activité soutenue,0.0001,0.1252,0.0001,23541.0,Proposer carte,10.0252,True,94,propension carte 13%,12.0,0.0155,0,0,41.5222,0
+362,4 — Très actif et diversifié,0.0001,0.1252,0.0001,12441.929,Proposer carte,10.0252,True,95,propension carte 13%,18.0,0.0072,0,0,28.4846,1
+374,3 — Activité soutenue,0.0062,0.1252,0.005,27672.869,Proposer carte,10.0252,True,96,propension carte 13%,12.0,0.1269,0,0,49.5441,1
+376,3 — Activité soutenue,0.0001,0.1252,0.0,28458.902,Proposer carte,10.0252,True,97,propension carte 13%,11.0,-0.0523,0,0,58.8392,0
+381,2 — Activité régulière,0.0001,0.1252,0.0,9594.585,Proposer carte,10.0252,True,98,propension carte 13%,9.0,0.0279,0,0,28.3833,1
+397,2 — Activité régulière,0.0001,0.1252,0.0001,36368.759,Proposer carte,10.0252,True,99,propension carte 13%,9.0,-0.0375,0,0,51.3648,0
+420,3 — Activité soutenue,0.0001,0.1252,0.0,12817.304,Proposer carte,10.0252,True,100,propension carte 13%,12.0,0.0671,0,0,52.3751,0
+425,4 — Très actif et diversifié,0.0001,0.1252,0.0001,8111.778,Proposer carte,10.0252,True,101,propension carte 13%,18.0,0.0454,0,0,39.8658,0
+428,3 — Activité soutenue,0.0001,0.1252,0.0,6681.985,Proposer carte,10.0252,True,102,propension carte 13%,8.0,-0.0769,0,0,66.5982,0
+429,3 — Activité soutenue,0.0001,0.1252,0.0001,20802.353,Proposer carte,10.0252,True,103,propension carte 13%,12.0,0.0228,0,0,33.4346,0
+437,4 — Très actif et diversifié,0.0001,0.1252,0.0005,27881.777,Proposer carte,10.0252,True,104,propension carte 13%,18.0,0.0567,0,0,34.9131,0
+447,3 — Activité soutenue,0.0001,0.1252,0.0001,21799.39,Proposer carte,10.0252,True,105,propension carte 13%,11.0,-0.0055,0,0,50.642,1
+458,3 — Activité soutenue,0.0001,0.1252,0.0001,18939.488,Proposer carte,10.0252,True,106,propension carte 13%,10.0,-0.0931,0,0,37.0842,0
+460,3 — Activité soutenue,0.0001,0.1252,0.0,5864.796,Proposer carte,10.0252,True,107,propension carte 13%,8.0,0.0505,0,0,64.6489,1
+461,3 — Activité soutenue,0.0001,0.1252,0.0,6123.812,Proposer carte,10.0252,True,108,propension carte 13%,9.0,-0.0878,0,0,73.7002,1
+463,3 — Activité soutenue,0.0001,0.1252,0.0,25883.183,Proposer carte,10.0252,True,109,propension carte 13%,11.0,-0.0883,0,0,59.4579,0
+481,4 — Très actif et diversifié,0.0001,0.1252,0.0,5543.315,Proposer carte,10.0252,True,110,propension carte 13%,14.0,0.0623,0,0,65.5852,1
+485,4 — Très actif et diversifié,0.0062,0.1252,0.0002,42518.987,Proposer carte,10.0252,True,111,propension carte 13%,20.0,-0.0386,0,0,33.9959,1
+517,3 — Activité soutenue,0.0001,0.1252,0.0,27750.693,Proposer carte,10.0252,True,112,propension carte 13%,9.0,-0.1565,0,0,59.7919,0
+532,2 — Activité régulière,0.0972,0.1252,0.0002,45832.654,Proposer carte,10.0252,True,113,risque de désengagement 10%; propension carte 13%,15.0,-0.0476,0,0,19.7125,0
+562,2 — Activité régulière,0.0001,0.1252,0.0001,9707.726,Proposer carte,10.0252,True,114,propension carte 13%,13.0,0.0692,0,0,23.1348,0
+568,2 — Activité régulière,0.0001,0.1252,0.0002,13629.518,Proposer carte,10.0252,True,115,propension carte 13%,7.0,-0.0749,0,0,19.1951,0
+572,4 — Très actif et diversifié,0.0001,0.1252,0.0001,22968.897,Proposer carte,10.0252,True,116,propension carte 13%,16.0,-0.0924,0,0,27.2444,1
+581,3 — Activité soutenue,0.0001,0.1252,0.0,3370.9,Proposer carte,10.0252,True,117,propension carte 13%,9.0,0.1351,0,0,76.6927,1
+590,2 — Activité régulière,0.0001,0.1252,0.0002,13159.51,Proposer carte,10.0252,True,118,propension carte 13%,7.0,-0.0616,0,0,21.0924,1
+593,2 — Activité régulière,0.0001,0.1252,0.0001,14669.891,Proposer carte,10.0252,True,119,propension carte 13%,9.0,0.0492,0,0,35.3758,1
+595,3 — Activité soutenue,0.1515,0.1252,0.0178,42494.309,Proposer carte,10.0252,True,120,risque de désengagement 15%; propension carte 13%,15.0,-0.0892,0,0,18.757,1
+645,3 — Activité soutenue,0.0972,0.1252,0.0124,57192.158,Proposer carte,10.0252,True,121,risque de désengagement 10%; propension carte 13%,21.0,0.1833,0,0,25.8289,0
+652,3 — Activité soutenue,0.0001,0.1252,0.0001,16786.094,Proposer carte,10.0252,True,122,propension carte 13%,11.0,0.0373,0,0,35.7892,1
+654,3 — Activité soutenue,0.0001,0.1252,0.0,5932.637,Proposer carte,10.0252,True,123,propension carte 13%,10.0,-0.0021,0,0,64.3094,0
+657,4 — Très actif et diversifié,0.0001,0.1252,0.0002,6886.823,Proposer carte,10.0252,True,124,propension carte 13%,14.0,-0.0496,0,0,24.3258,0
+676,3 — Activité soutenue,0.0001,0.1252,0.0,6591.419,Proposer carte,10.0252,True,125,propension carte 13%,12.0,0.0847,0,0,58.0671,0
+700,4 — Très actif et diversifié,0.0001,0.1252,0.0,5811.444,Proposer carte,10.0252,True,126,propension carte 13%,13.0,-0.0602,0,0,61.681,0
+733,2 — Activité régulière,0.0972,0.1252,0.0002,49499.226,Proposer carte,10.0252,True,127,risque de désengagement 10%; propension carte 13%,17.0,0.0567,0,0,38.8693,0
+748,3 — Activité soutenue,0.0001,0.1252,0.0001,12892.187,Proposer carte,10.0252,True,128,propension carte 13%,12.0,0.0564,0,0,25.6865,1
+759,4 — Très actif et diversifié,0.0001,0.1252,0.0,3873.946,Proposer carte,10.0252,True,129,propension carte 13%,14.0,0.1165,0,0,23.3155,0
+765,2 — Activité régulière,0.0001,0.1252,0.0,4604.688,Proposer carte,10.0252,True,130,propension carte 13%,8.0,-0.0671,0,0,23.6632,0
+766,3 — Activité soutenue,0.0001,0.1252,0.0001,22013.185,Proposer carte,10.0252,True,131,propension carte 13%,11.0,-0.0802,0,0,40.5065,0
+782,4 — Très actif et diversifié,0.0001,0.1252,0.0173,26502.892,Proposer carte,10.0252,True,132,propension carte 13%,17.0,0.3685,0,0,52.6242,1
+795,3 — Activité soutenue,0.0001,0.1252,0.0,6863.883,Proposer carte,10.0252,True,133,propension carte 13%,11.0,-0.0292,0,0,61.2047,0
+802,3 — Activité soutenue,0.0001,0.1252,0.0,5101.193,Proposer carte,10.0252,True,134,propension carte 13%,10.0,-0.0549,0,0,67.2416,1
+816,3 — Activité soutenue,0.0062,0.1252,,47105.496,Proposer carte,10.0252,True,135,propension carte 13%,16.0,-0.0892,0,1,37.2512,0
+824,3 — Activité soutenue,0.0001,0.1252,0.0001,9494.787,Proposer carte,10.0252,True,136,propension carte 13%,10.0,-0.0796,0,0,57.5113,0
+841,3 — Activité soutenue,0.0001,0.1252,0.0,5863.197,Proposer carte,10.0252,True,137,propension carte 13%,12.0,0.1922,0,0,67.8932,0
+847,2 — Activité régulière,0.0062,0.1252,0.0002,7147.553,Proposer carte,10.0252,True,138,propension carte 13%,7.0,-0.2219,0,0,21.4045,0
+848,4 — Très actif et diversifié,0.0001,0.1252,0.0001,10145.713,Proposer carte,10.0252,True,139,propension carte 13%,17.0,0.031,0,0,58.4394,0
+858,2 — Activité régulière,0.0062,0.1252,0.0003,25854.33,Proposer carte,10.0252,True,140,propension carte 13%,13.0,0.0926,0,0,24.1369,1
+866,4 — Très actif et diversifié,0.0001,0.1252,0.0,14994.908,Proposer carte,10.0252,True,141,propension carte 13%,19.0,-0.0588,0,0,27.2991,1
+872,3 — Activité soutenue,0.0001,0.1252,0.0001,6162.863,Proposer carte,10.0252,True,142,propension carte 13%,11.0,-0.0767,0,0,27.5017,1
+875,3 — Activité soutenue,0.0001,0.1252,0.0,6339.068,Proposer carte,10.0252,True,143,propension carte 13%,9.0,-0.0389,0,0,74.3628,0
+892,4 — Très actif et diversifié,0.0001,0.1252,0.0,6154.751,Proposer carte,10.0252,True,144,propension carte 13%,11.0,-0.0328,0,0,64.5749,1
+893,2 — Activité régulière,0.0001,0.1252,0.0,24758.873,Proposer carte,10.0252,True,145,propension carte 13%,9.0,0.0306,0,0,19.6413,1
+922,4 — Très actif et diversifié,0.0001,0.1252,0.0,6997.759,Proposer carte,10.0252,True,146,propension carte 13%,16.0,-0.081,0,0,19.5756,0
+925,3 — Activité soutenue,0.0001,0.1252,0.0,21843.15,Proposer carte,10.0252,True,147,propension carte 13%,11.0,0.0535,0,0,18.5352,0
+928,3 — Activité soutenue,0.0001,0.1252,0.0001,9926.848,Proposer carte,10.0252,True,148,propension carte 13%,10.0,-0.1657,0,0,22.1629,1
+942,2 — Activité régulière,0.0001,0.1252,0.0001,6158.937,Proposer carte,10.0252,True,149,propension carte 13%,10.0,-0.1872,0,0,22.2834,1
+947,4 — Très actif et diversifié,0.0001,0.1252,0.0,6501.786,Proposer carte,10.0252,True,150,propension carte 13%,14.0,-0.0245,0,0,52.115,1
+949,3 — Activité soutenue,0.0001,0.1252,0.0002,15392.288,Proposer carte,10.0252,True,151,propension carte 13%,8.0,-0.0998,0,0,30.2943,1
+963,3 — Activité soutenue,0.0001,0.1252,0.0001,19464.606,Proposer carte,10.0252,True,152,propension carte 13%,9.0,-0.1177,0,0,25.6016,0
+964,2 — Activité régulière,0.0001,0.1252,0.0,5933.718,Proposer carte,10.0252,True,153,propension carte 13%,8.0,-0.035,0,0,23.8631,1
+976,3 — Activité soutenue,0.0001,0.1252,0.0,23985.271,Proposer carte,10.0252,True,154,propension carte 13%,12.0,0.0745,0,0,59.5291,1
+987,3 — Activité soutenue,0.0001,0.1252,0.0001,13499.254,Proposer carte,10.0252,True,155,propension carte 13%,12.0,0.0421,0,0,22.7187,1
+994,2 — Activité régulière,0.0119,0.1252,0.0001,9562.851,Proposer carte,10.0252,True,156,rupture d'activité détectée (CUSUM); propension carte 13%,10.0,-0.1054,0,0,23.8686,1
+1003,4 — Très actif et diversifié,0.0001,0.1252,0.0001,23392.658,Proposer carte,10.0252,True,157,propension carte 13%,15.0,0.0469,0,0,59.2882,1
+1006,4 — Très actif et diversifié,0.0001,0.1252,0.0,4720.766,Proposer carte,10.0252,True,158,propension carte 13%,20.0,-0.0746,0,0,37.2183,0
+1011,4 — Très actif et diversifié,0.0001,0.1252,,24476.896,Proposer carte,10.0252,True,159,propension carte 13%,15.0,-0.0352,0,1,54.653,0
+1029,4 — Très actif et diversifié,0.0257,0.1252,0.0002,63216.856,Proposer carte,10.0252,True,160,propension carte 13%,24.0,0.0233,0,0,31.6769,1
+1030,4 — Très actif et diversifié,0.0001,0.1252,0.0,5794.694,Proposer carte,10.0252,True,161,propension carte 13%,12.0,-0.0479,0,0,75.1485,0
+1066,3 — Activité soutenue,0.0242,0.1252,0.0005,52713.723,Proposer carte,10.0252,True,162,propension carte 13%,15.0,0.0604,0,0,42.4723,0
+1073,3 — Activité soutenue,0.0001,0.1252,0.0001,9096.602,Proposer carte,10.0252,True,163,propension carte 13%,13.0,0.1,0,0,26.6146,0
+1075,4 — Très actif et diversifié,0.0001,0.1252,0.0,8119.573,Proposer carte,10.0252,True,164,propension carte 13%,13.0,-0.0209,0,0,22.9213,0
+1079,3 — Activité soutenue,0.0001,0.1252,0.0,32158.818,Proposer carte,10.0252,True,165,propension carte 13%,11.0,-0.0119,0,0,54.8912,1
+1090,3 — Activité soutenue,0.0001,0.1252,0.0,7207.311,Proposer carte,10.0252,True,166,propension carte 13%,12.0,-0.0115,0,0,44.8652,0
+1109,2 — Activité régulière,0.0001,0.1252,0.0001,20748.453,Proposer carte,10.0252,True,167,propension carte 13%,7.0,-0.1545,0,0,30.2861,0
+1113,4 — Très actif et diversifié,0.0001,0.1252,0.0002,9988.548,Proposer carte,10.0252,True,168,propension carte 13%,12.0,-0.1311,0,0,20.898,0
+1124,4 — Très actif et diversifié,0.0257,0.1252,0.0027,57672.61,Proposer carte,10.0252,True,169,propension carte 13%,19.0,-0.1007,0,0,30.9815,1
+1126,3 — Activité soutenue,0.0001,0.1252,0.0001,6567.895,Proposer carte,10.0252,True,170,propension carte 13%,10.0,-0.0835,0,0,27.7509,1
+1128,3 — Activité soutenue,0.0001,0.1252,0.0,5945.961,Proposer carte,10.0252,True,171,propension carte 13%,8.0,-0.0692,0,0,77.9603,0
+1129,4 — Très actif et diversifié,0.0001,0.1252,0.0001,28680.738,Proposer carte,10.0252,True,172,propension carte 13%,13.0,-0.1081,0,0,22.9131,1
+1135,3 — Activité soutenue,0.0001,0.1252,0.0,4511.663,Proposer carte,10.0252,True,173,propension carte 13%,11.0,0.0867,0,0,65.0075,0
+1158,3 — Activité soutenue,0.0001,0.1252,0.0,6459.246,Proposer carte,10.0252,True,174,propension carte 13%,11.0,0.0449,0,0,66.8994,0
+1161,3 — Activité soutenue,0.0001,0.1252,0.0,6113.028,Proposer carte,10.0252,True,175,propension carte 13%,7.0,0.0068,0,0,77.0157,1
+1169,4 — Très actif et diversifié,0.0257,0.1252,0.0009,38348.007,Proposer carte,10.0252,True,176,propension carte 13%,25.0,0.1439,0,0,29.399,0
+1170,4 — Très actif et diversifié,0.0001,0.1252,0.0002,28895.221,Proposer carte,10.0252,True,177,propension carte 13%,13.0,0.0147,0,0,47.6715,0
+1174,4 — Très actif et diversifié,0.0001,0.1252,0.0003,24738.834,Proposer carte,10.0252,True,178,propension carte 13%,18.0,-0.0059,0,0,24.1314,1
+1180,2 — Activité régulière,0.0001,0.1252,0.0002,17387.711,Proposer carte,10.0252,True,179,propension carte 13%,8.0,-0.0026,0,0,42.8884,1
+1184,3 — Activité soutenue,0.0001,0.1252,0.0001,43946.322,Proposer carte,10.0252,True,180,propension carte 13%,7.0,-0.1543,0,0,33.0404,1
+1214,3 — Activité soutenue,0.0001,0.1252,0.0,17602.416,Proposer carte,10.0252,True,181,propension carte 13%,9.0,-0.0739,0,0,45.358,0
+1218,2 — Activité régulière,0.0001,0.1252,0.0001,37440.423,Proposer carte,10.0252,True,182,propension carte 13%,7.0,-0.195,0,0,56.6598,0
+1238,3 — Activité soutenue,0.0001,0.1252,0.0,5727.077,Proposer carte,10.0252,True,183,propension carte 13%,10.0,0.0586,0,0,76.0055,0
+1252,4 — Très actif et diversifié,0.0001,0.1252,,28461.098,Proposer carte,10.0252,True,184,propension carte 13%,11.0,-0.0251,0,1,36.8214,1
+1289,3 — Activité soutenue,0.0001,0.1252,0.0,25738.103,Proposer carte,10.0252,True,185,propension carte 13%,10.0,-0.0942,0,0,58.1958,0
+1292,4 — Très actif et diversifié,0.0001,0.1252,0.0005,13626.57,Proposer carte,10.0252,True,186,propension carte 13%,20.0,0.0831,0,0,20.4025,0
+1323,3 — Activité soutenue,0.0001,0.1252,0.0001,23099.894,Proposer carte,10.0252,True,187,propension carte 13%,11.0,-0.0693,0,0,34.2286,0
+1324,4 — Très actif et diversifié,0.0001,0.1252,0.0001,20271.428,Proposer carte,10.0252,True,188,propension carte 13%,15.0,0.1241,0,0,29.7577,1
+1332,3 — Activité soutenue,0.0001,0.1252,0.0,26032.697,Proposer carte,10.0252,True,189,propension carte 13%,12.0,0.0426,0,0,37.9576,0
+1337,3 — Activité soutenue,0.0001,0.1252,0.0001,7565.002,Proposer carte,10.0252,True,190,propension carte 13%,10.0,-0.1195,0,0,19.0664,1
+1348,4 — Très actif et diversifié,0.0001,0.1252,0.0153,8430.155,Proposer carte,10.0252,True,191,propension carte 13%,18.0,0.282,0,0,26.3409,1
+1350,4 — Très actif et diversifié,0.0062,0.1252,0.0008,25095.941,Proposer carte,10.0252,True,192,propension carte 13%,16.0,0.0307,0,0,55.1978,0
+1355,3 — Activité soutenue,0.0001,0.1252,0.0043,19162.296,Proposer carte,10.0252,True,193,propension carte 13%,11.0,-0.0163,0,0,39.2252,1
+1357,4 — Très actif et diversifié,0.0001,0.1252,0.0,3929.19,Proposer carte,10.0252,True,194,propension carte 13%,11.0,-0.0701,0,0,22.5681,0
+1358,3 — Activité soutenue,0.0001,0.1252,0.0,6605.163,Proposer carte,10.0252,True,195,propension carte 13%,13.0,0.1047,0,0,37.8097,1
+1361,3 — Activité soutenue,0.0001,0.1252,0.0003,22673.304,Proposer carte,10.0252,True,196,propension carte 13%,12.0,0.064,0,0,46.8036,0
+1362,2 — Activité régulière,0.0632,0.1252,0.0003,15899.784,Proposer carte,10.0252,True,197,risque de désengagement 6%; propension carte 13%,10.0,0.2662,0,0,45.7577,0
+1375,3 — Activité soutenue,0.0001,0.1252,,23360.837,Proposer carte,10.0252,True,198,propension carte 13%,13.0,-0.0681,0,1,41.6728,0
+1380,4 — Très actif et diversifié,0.0001,0.1252,0.0005,26835.103,Proposer carte,10.0252,True,199,propension carte 13%,16.0,0.0333,0,0,37.6509,0
+1384,2 — Activité régulière,0.0001,0.1252,0.0001,36959.332,Proposer carte,10.0252,True,200,propension carte 13%,9.0,-0.0321,0,0,58.8747,0

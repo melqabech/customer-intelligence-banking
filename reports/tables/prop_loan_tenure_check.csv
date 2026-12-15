@@ -1,0 +1,2 @@
+share_loans_within_24m,pr_auc_tenure_only,roc_auc_tenure_only,pr_auc_full_model,pr_auc_full_model_tenure_le_24,roc_auc_full_model_tenure_le_24,base_rate_tenure_le_24
+1.0,0.06,0.8395,0.4707,0.4718,0.9288,0.0445

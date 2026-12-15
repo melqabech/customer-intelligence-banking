@@ -1,0 +1,14 @@
+controle,valeur
+trans_sans_compte,0
+carte_sans_disp,0
+comptes_sans_titulaire,0
+comptes_plusieurs_titulaires,0
+clients_plusieurs_comptes,0
+cartes_sur_mandataire,0
+comptes_plusieurs_prets,0
+trans_avant_ouverture,0
+cartes_avant_ouverture,0
+trans_doublons_id,0
+trans_category_nulle,0
+trans_montant_nul,14
+district_valeurs_manquantes,1

@@ -1,0 +1,51 @@
+{
+  "rows": {
+    "district": 77,
+    "account": 4500,
+    "client": 5369,
+    "disp": 5369,
+    "card": 892,
+    "loan": 682,
+    "orders": 6471,
+    "trans": 1056320
+  },
+  "integrity": {
+    "trans_sans_compte": 0,
+    "carte_sans_disp": 0,
+    "comptes_sans_titulaire": 0,
+    "comptes_plusieurs_titulaires": 0,
+    "clients_plusieurs_comptes": 0,
+    "cartes_sur_mandataire": 0,
+    "comptes_plusieurs_prets": 0,
+    "trans_avant_ouverture": 0,
+    "cartes_avant_ouverture": 0,
+    "trans_doublons_id": 0,
+    "trans_category_nulle": 0,
+    "trans_montant_nul": 14,
+    "district_valeurs_manquantes": 1
+  },
+  "period": {
+    "dmin": "2013-01-01",
+    "dmax": "2018-12-31"
+  },
+  "inactivity_gaps": {
+    "gaps_90": 67.0,
+    "accounts_90": 50.0,
+    "gaps_180": 27.0,
+    "accounts_180": 24.0,
+    "gap_median": 4.0,
+    "gap_p99": 30.0
+  },
+  "accounts_last_relevant_tx_before_2018_10": 21,
+  "cards_by_type": {
+    "C": 659,
+    "G": 88,
+    "J": 145
+  },
+  "loans_by_status": {
+    "A": 203,
+    "B": 31,
+    "C": 403,
+    "D": 45
+  }
+}

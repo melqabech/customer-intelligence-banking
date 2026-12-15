@@ -1,0 +1,7 @@
+month,card_adopters_engine,churners_engine,card_adopters_card_only,churners_card_only,card_adopters_churn_only,churners_churn_only
+2018-01,35,15,64,4,19,66
+2018-02,43,10,68,0,20,57
+2018-03,54,4,71,1,24,48
+2018-04,62,8,74,1,25,31
+2018-05,51,4,85,1,25,22
+2018-06,75,3,102,2,34,23

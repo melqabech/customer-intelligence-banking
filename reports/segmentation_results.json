@@ -1,0 +1,256 @@
+{
+  "dbscan_note": "DBSCAN ne trouve pas de structure de densité exploitable si n_clusters <= 2 avec un cluster dominant",
+  "graph_own_space_silhouette": 0.22695261786843252,
+  "segmentation_K": 5,
+  "gmm_covariance": "full",
+  "gmm_best_bic": {
+    "covariance": "full",
+    "k": 10,
+    "bic": 63144.96288456335
+  },
+  "dbscan_best": {
+    "min_samples": 20.0,
+    "eps_quantile": 0.8,
+    "eps": 1.5622960961849288,
+    "n_clusters": 3.0,
+    "noise_share": 0.09937456567060458,
+    "silhouette": 0.4937771776460026,
+    "davies_bouldin": 0.7290741826755859,
+    "calinski_harabasz": 2230.211509257008
+  },
+  "graph": {
+    "n_client_nodes": 2878,
+    "n_item_nodes": 27,
+    "n_edges": 17884,
+    "louvain_communities": 10,
+    "louvain_modularity": 0.1785,
+    "community_item_nodes": [
+      [
+        "op:C_CIC",
+        "op:D_CCW",
+        "op:D_WIC",
+        "op:P_WIC",
+        "prod:has_card",
+        "prod:has_loan"
+      ],
+      [
+        "bank:AB",
+        "bank:CD",
+        "bank:YZ",
+        "op:D_ROB"
+      ],
+      [
+        "bank:MN",
+        "bank:UV",
+        "op:C_COB"
+      ],
+      [
+        "bank:EF",
+        "bank:ST"
+      ],
+      [
+        "bank:IJ",
+        "prod:has_disponent"
+      ],
+      [
+        "bank:OP"
+      ]
+    ],
+    "svd_explained": 0.4485
+  },
+  "hmm": {
+    "K": 5,
+    "selection": [
+      {
+        "k": 3,
+        "loglik": -95250.24,
+        "bic": 190930.67,
+        "converged": true
+      },
+      {
+        "k": 4,
+        "loglik": 48072.86,
+        "bic": -95523.07,
+        "converged": true
+      },
+      {
+        "k": 5,
+        "loglik": 243729.32,
+        "bic": -486620.91,
+        "converged": true
+      },
+      {
+        "k": 6,
+        "loglik": 149666.77,
+        "bic": -298258.08,
+        "converged": true
+      },
+      {
+        "k": 7,
+        "loglik": 317378.65,
+        "bic": -633421.45,
+        "converged": true
+      }
+    ],
+    "bic_relative_gain": [
+      NaN,
+      2.9988,
+      0.8037,
+      -0.6315,
+      0.5291
+    ],
+    "state_names": [
+      "Creux transitoire / quasi inactif",
+      "Faible activité",
+      "Activité régulière",
+      "Activité soutenue",
+      "Très actif et diversifié"
+    ],
+    "persistence_diag": [
+      0.041,
+      0.5776,
+      0.6375,
+      0.7279,
+      0.8864
+    ],
+    "expected_duration_months": [
+      1.0,
+      2.4,
+      2.8,
+      3.7,
+      8.8
+    ],
+    "forecast_tv_distance_h3_h6_h12": [
+      0.0621,
+      0.0634,
+      0.0847
+    ],
+    "trajectory_examples": [
+      31,
+      99,
+      3,
+      9
+    ]
+  },
+  "dtw": {
+    "K": 4,
+    "n_series": 1941,
+    "profiles": [
+      {
+        "dtw_cluster": 0,
+        "n": 233,
+        "churn_3m": 0.0302,
+        "adoption_carte_6m": 0.0283,
+        "tx_mois": 4.6552,
+        "slope": 0.0414,
+        "volatility": 0.2596
+      },
+      {
+        "dtw_cluster": 1,
+        "n": 751,
+        "churn_3m": 0.0027,
+        "adoption_carte_6m": 0.0271,
+        "tx_mois": 3.7106,
+        "slope": 0.0039,
+        "volatility": 0.0817
+      },
+      {
+        "dtw_cluster": 2,
+        "n": 855,
+        "churn_3m": 0.0024,
+        "adoption_carte_6m": 0.0215,
+        "tx_mois": 4.2211,
+        "slope": -0.0036,
+        "volatility": 0.0569
+      },
+      {
+        "dtw_cluster": 3,
+        "n": 102,
+        "churn_3m": 0.037,
+        "adoption_carte_6m": 0.0206,
+        "tx_mois": 2.817,
+        "slope": -0.0429,
+        "volatility": 0.2595
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "method": "rfm",
+      "n_segments": 6,
+      "silhouette": -0.0243,
+      "davies_bouldin": 6.3534,
+      "calinski_harabasz": 95.4444,
+      "churn_rate_spread": 0.0207,
+      "card_rate_spread": 0.0228,
+      "temporal_ari": NaN,
+      "share_same_segment_12m": NaN
+    },
+    {
+      "method": "kmeans",
+      "n_segments": 5,
+      "silhouette": 0.1622,
+      "davies_bouldin": 1.9154,
+      "calinski_harabasz": 816.9493,
+      "churn_rate_spread": 0.0164,
+      "card_rate_spread": 0.0537,
+      "temporal_ari": 0.4914,
+      "share_same_segment_12m": 0.7679
+    },
+    {
+      "method": "gmm",
+      "n_segments": 5,
+      "silhouette": 0.1196,
+      "davies_bouldin": 2.5651,
+      "calinski_harabasz": 704.5816,
+      "churn_rate_spread": 0.0104,
+      "card_rate_spread": 0.0433,
+      "temporal_ari": 0.4901,
+      "share_same_segment_12m": 0.7272
+    },
+    {
+      "method": "dbscan",
+      "n_segments": 3,
+      "silhouette": 0.3985,
+      "davies_bouldin": 0.9817,
+      "calinski_harabasz": 1391.4475,
+      "churn_rate_spread": 0.0135,
+      "card_rate_spread": 0.0165,
+      "temporal_ari": NaN,
+      "share_same_segment_12m": NaN
+    },
+    {
+      "method": "graph",
+      "n_segments": 5,
+      "silhouette": -0.053,
+      "davies_bouldin": 4.5022,
+      "calinski_harabasz": 140.4755,
+      "churn_rate_spread": 0.0177,
+      "card_rate_spread": 0.038,
+      "temporal_ari": NaN,
+      "share_same_segment_12m": NaN
+    },
+    {
+      "method": "hmm",
+      "n_segments": 5,
+      "silhouette": 0.0342,
+      "davies_bouldin": 3.3427,
+      "calinski_harabasz": 137.2857,
+      "churn_rate_spread": 0.0714,
+      "card_rate_spread": 0.0462,
+      "temporal_ari": NaN,
+      "share_same_segment_12m": 0.8079
+    },
+    {
+      "method": "dtw",
+      "n_segments": 4,
+      "silhouette": -0.0148,
+      "davies_bouldin": 6.8518,
+      "calinski_harabasz": 21.4573,
+      "churn_rate_spread": 0.0346,
+      "card_rate_spread": 0.0077,
+      "temporal_ari": NaN,
+      "share_same_segment_12m": NaN
+    }
+  ]
+}

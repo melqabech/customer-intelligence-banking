@@ -1,0 +1,4 @@
+model,score_psi_train_vs_valid,score_psi_train_vs_test
+churn,0.0005,0.0006
+target_card,0.0175,0.032
+target_loan,0.027,0.0763

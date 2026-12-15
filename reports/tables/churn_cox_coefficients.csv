@@ -1,0 +1,15 @@
+covariate,coef,exp(coef),p
+frequency_sa_3m,0.1718,1.1874,0.0001
+activity_gap_vs_habit,0.0219,1.0221,0.609
+transaction_growth_3m,-0.0394,0.9614,0.343
+activity_volatility,0.1725,1.1883,0.0001
+balance_mean_3m,0.1956,1.216,0.0
+operation_diversity_3m,-0.1905,0.8265,0.0
+tenure_months,0.0614,1.0633,0.1501
+age,-0.1281,0.8798,0.0025
+has_card,-0.0139,0.9862,0.7255
+has_loan,0.0855,1.0893,0.0329
+cusum_down,0.0988,1.1038,0.0102
+bocpd_short_run,0.1074,1.1134,0.0
+hmm_p_low_next,0.1653,1.1798,0.0
+transaction_recency,-0.1487,0.8618,0.0002

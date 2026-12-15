@@ -1,0 +1,6 @@
+segment_hmm,Aucune action,Proposer carte,Proposer prêt,Rétention,Surveiller
+0 — Creux transitoire / quasi inactif,0,20,0,3,82
+1 — Faible activité,0,45,3,2,78
+2 — Activité régulière,418,235,25,14,8
+3 — Activité soutenue,1316,562,37,15,4
+4 — Très actif et diversifié,1060,509,44,20,0
