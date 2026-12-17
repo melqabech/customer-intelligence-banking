@@ -40,7 +40,7 @@ Limites assumées :
 
 - Système d'alerte : le niveau **Prioritaire** (6 % des clients-mois) concentre **70 % des désengagements** du test (taux observé 12 % contre 1,1 % en moyenne).
 - Survie : C-index **0,90** (Random Survival Forest) et 0,84 (Cox pénalisé). Les signaux de rupture (BOCPD, CUSUM) et la probabilité HMM de passer à un état faible sont significatifs dans le modèle de Cox.
-- **Résultat honnête** : les variables de rupture et HMM n'améliorent **pas significativement** la discrimination par rapport aux variables classiques (PR-AUC XGBoost 0,19 vs 0,18, IC bootstrap qui se recouvrent). Leur apport est l'explication et l'alerte, pas l'AUC.
+- **Résultat honnête** : les variables de rupture et HMM n'améliorent **pas significativement** la discrimination par rapport aux variables classiques (PR-AUC XGBoost 0,19 avec les seules variables classiques contre 0,18 en ajoutant ruptures et HMM, IC bootstrap qui se recouvrent). Leur apport est l'explication et l'alerte, pas l'AUC.
 
 **Propensity (6 mois)**
 
